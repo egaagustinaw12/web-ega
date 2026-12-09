@@ -1,0 +1,89 @@
+/* Mengatur warna dasar halaman */
+body {
+    background-color: #e3f2fd;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* Mengatur Header & Navigasi Atas agar sejajar rapi */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+}
+
+.main-header .logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    margin-left: 15px;
+    color: blue;
+}
+
+/* Mengatur warna teks judul dan paragraf */
+h1 {
+    color: #333333;
+}
+
+p {
+    color: #444444;
+}
+
+/* Mengatur tabel biodata agar rapi standar sekolah */
+table {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #b0bec5;
+}
+
+th {
+    background-color: #cfd8dc;
+    text-align: left;
+    width: 30%;
+    color: #263238;
+}
+
+td img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* Mengatur tampilan form agar rapi standar */
+form {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #b0bec5;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+}
+
+/* Mengatur bagian footer di bawah */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #333333;
+}
